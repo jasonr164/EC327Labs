@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+int poop (int s, int e, int inc) {
+  while (s >= e) {
+    cout << s << ", ";
+    s -= inc;
+  }
+  cout << endl;
+  return 0;
+}
+
+int pee (int s, int e, int inc) {
+  while (s >= e) {
+    cout << s << ", ";
+    s += inc;
+  }
+  cout << endl;
+  return 0;
+}
+
+int main () {
+  while(true) {
+    int start;
+    int end;
+    int inc;
+    cout << "Start: ";
+    cin >> start;
+    cout << "End: ";
+    cin >> end;
+    cout << "Step amount: ";
+    cin >> inc;
+  
+    if (start > end) {
+      poop(start, end, inc);
+    } if (start < end) {
+      pee(start, end, inc);
+    } else {
+      cout << "See you later!" << endl;
+      break;
+    }
+  }
+}
